@@ -3,9 +3,23 @@
 ## Pre-requisite
 You will need `miniconda` or `anaconda` or some python virtual environment manager (e.g. `virtualenv`). 
 
-Install at least `mne` and `mne-bids`, along with their dependencies. 
+Install at least `mne`, `mne-bids` and `ipyfilechooser`, along with their dependencies. 
 
-If you use conda, you may create an environment from `environment.yml` in this directory. 
+If you use `conda`, you may create an environment from `environment.yml` in this directory. 
+
+## Steps to take
+Check [this jupyter notebook](./ctf_ds_bids.ipynb). 
+You will be able to convert CTF `.ds` datasets manually, one at a time.
+
+If you would like to automate this for several datasets, 
+extract the last three cells as a loop and run the loop. 
+
 
 TBC
- 
+
+References
+----------
+Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+
+Niso, G., Gorgolewski, K. J., Bock, E., Brooks, T. L., Flandin, G., Gramfort, A., Henson, R. N., Jas, M., Litvak, V., Moreau, J., Oostenveld, R., Schoffelen, J., Tadel, F., Wexler, J., Baillet, S. (2018). MEG-BIDS, the brain imaging data structure extended to magnetoencephalography. Scientific Data, 5, 180110.https://doi.org/10.1038/sdata.2018.110
+
