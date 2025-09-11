@@ -5,4 +5,5 @@ Playground for BIDS
 > WIP
 
 # Option 1: convert `.ds` with `mne`
+See the [README](/mne/README.md)
 
