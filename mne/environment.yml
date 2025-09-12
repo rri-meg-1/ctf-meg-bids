@@ -467,4 +467,3 @@ dependencies:
   - zlib-ng=2.2.5=hde8ca8f_0
   - zstandard=0.24.0=py313h736c1ce_1
   - zstd=1.5.7=hb8e6e7a_2
-prefix: /rri_disks/leto/meltzer_lab/wchen/melgs1_conda_envs/mne_bids

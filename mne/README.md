@@ -1,6 +1,6 @@
 # Using `mne-bids` to convert CTF datasets to BIDS
 
-## Pre-requisite
+## Pre-requisites
 You will need `miniconda` or `anaconda` or some python virtual environment manager (e.g. `virtualenv`). 
 
 Install at least `mne`, `mne-bids` and `ipyfilechooser`, along with their dependencies. 
@@ -18,7 +18,7 @@ Invoke [this script](./convert_ctf_ds_to_bids.py).
 Not sure how to use the script? 
 try:
 ```bash
-python3 YOUR_PATH/convert_ctf_ds_to_bids.py -h
+python3 YOUR_PATH_TO/convert_ctf_ds_to_bids.py -h
 ```
 
 TBC
