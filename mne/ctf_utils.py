@@ -5,7 +5,8 @@ from pathlib import Path
 import re
 
 # vendor imports
-from mne_bids import BIDSPath
+import mne
+from mne_bids import BIDSPath, write_raw_bids
 
 @dataclass
 class CtfRunInfo:
@@ -28,6 +29,19 @@ def build_bids_path_from_ctf_ds_path(
     ctf_run_info = parse_ds_name(path_to_source_ds.name) # get .ds's name and parse
     return BIDSPath(
         subject=ctf_run_info.participant_id, session=session,
-        run=ctf_run_info.run, datatype='meg', 
+        run=ctf_run_info.run, acquisition=ctf_run_info.run, datatype='meg', 
         task=task, root=root
     )
+
+def convert_ds_to_bids(src: str, dest: str, ses: str, task: str) -> BIDSPath:
+    path_to_src_ds = Path(src)
+    path_to_bids_root = Path(dest)
+    bids_destination_path = build_bids_path_from_ctf_ds_path(
+        path_to_src_ds,
+        root=path_to_bids_root,
+        session=ses, 
+        task=task
+    )
+
+    raw = mne.io.read_raw_ctf(path_to_src_ds)
+    return write_raw_bids(raw, bids_path=bids_destination_path)
