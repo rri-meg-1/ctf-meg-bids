@@ -8,12 +8,18 @@ Install at least `mne`, `mne-bids` and `ipyfilechooser`, along with their depend
 If you use `conda`, you may create an environment from `environment.yml` in this directory. 
 
 ## Steps to take
+### conversion using a `jupyter` notebook 
 Check [this jupyter notebook](./ctf_ds_bids.ipynb). 
 You will be able to convert CTF `.ds` datasets manually, one at a time.
 
-If you would like to automate this for several datasets, 
-extract the last three cells as a loop and run the loop. 
+### conversion on the command line
+Invoke [this script](./convert_ctf_ds_to_bids.py). 
 
+Not sure how to use the script? 
+try:
+```bash
+python3 YOUR_PATH/convert_ctf_ds_to_bids.py -h
+```
 
 TBC
 
